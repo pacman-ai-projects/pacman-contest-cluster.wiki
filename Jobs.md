@@ -1,4 +1,4 @@
-A job is a named tuple with the following fields:
+A job represents a single game played between two opponents on one map. It is a named tuple with the following fields:
 * command - The command to run the game. This does a number of things including unzipping code, making directories and running the actual python script.
 * required_files - Files needed to run the command. This is currently empty as the code is transferred at the start separately, not individually per job.
 * return_files - Files to be copied back to the tmp folder. This is generally the replay and log files.
