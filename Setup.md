@@ -115,3 +115,5 @@ IndexOptions FancyIndexing FoldersFirst NameWidth=* DescriptionWidth=*
 ```
 
 NOTE: One could install the lighter Lighttpd web-server, but it happens that it does not use `.htaccess` so it is more difficult to set-up per directory listing.
+
+
