@@ -37,7 +37,7 @@
 
   You can get some of the FF planners [here](https://github.com/ssardina-planning/planners).
 
-#### Central Script Host
+## Central Script Host
 
 In the **local machine** (e.g., your laptop) that will dispatch game jobs to the cluster via the `pacman_contest_cluster.py` script:
 
@@ -76,7 +76,7 @@ Hence, the user of this system must provide:
   - Main columns are: `STUDENT_ID` and `TEAM_NAME`
   - If no file provided is provided, team names are taken directly from the submitted zip files (this is the option used at unimelb).
 
-#### Web-server configuration
+## Web-server configuration
 
 Install Apache web-server first:
 
@@ -105,7 +105,7 @@ To allow directory listing and configure per directory, first disable listig by 
 </Directory>
 ```
 
-The key here is to disable out `Indexes` and `FollowSymLinks` by default, and allow overrriding via `.htaacess` files with `AllowOverride all`.
+The key here is to disable out `Indexes` and `FollowSymLinks` by default, and allow overriding via `.htaacess` files with `AllowOverride all`.
 
 Then, to allow listing in a folder, add `.htaccess` file (permission `0755`) there with:
 
