@@ -1,4 +1,4 @@
-# Welcome to wiki of the Pacman Contest Cluster System wiki!
+# Welcome to wiki of the Pacman Contest Cluster System!
 
 This system runs a full Pacman Capture the Flag tournament among many teams using a _cluster of machines/CPUs_ (e.g., [Australia's NeCTAR](https://nectar.org.au/)).
 
@@ -37,7 +37,7 @@ A brief overview of some terminology:
 - Can resume a partial ran contest or extend an existing contest.
 - Save options into a JSON file `config.json` for future runs using `--build-config-file` option.
 
-## OVERVIEW OF MARKING PROCESS
+## Overview Of Marking Process
 
 In a nutshell, the script follows the following steps:
 
